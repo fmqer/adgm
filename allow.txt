@@ -71,3 +71,4 @@
 @@||dualstack‑logs.amap.com^
 @@||mars.jd.com^
 @@||blackhole.m.jd.com^
+@@||policy.jd.com^
