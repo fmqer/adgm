@@ -69,3 +69,5 @@
 @@||log.tbs.qq.com^
 @@||config-api-prod.tclai.top^
 @@||dualstack‑logs.amap.com^
+@@||mars.jd.com^
+@@||blackhole.m.jd.com^
