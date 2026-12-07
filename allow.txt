@@ -78,3 +78,9 @@
 @@||toblog.ctobsnssdk.com^
 @@||im-x.jd.com^
 @@||mllog.jd.com^
+@@||guid.tpns.tencent.com^
+@@||www.google.com^$important
+@@||www.bing.com^$important
+@@||pull-hls-e13.douyincdn.com^$important
+@@||pull-tsl-q13.douyincdn.com^$important
+@@||pull-hls-f13.douyinliving.com^$important
