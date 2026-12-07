@@ -76,3 +76,5 @@
 @@||aeventlog.beacon.qq.com^
 @@||analytics.map.qq.com^
 @@||toblog.ctobsnssdk.com^
+@@||im-x.jd.com^
+@@||mllog.jd.com^
