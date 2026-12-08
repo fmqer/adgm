@@ -86,3 +86,4 @@
 @@||pull-hls-f13.douyinliving.com^$important
 @@||dsh-otel-collector.deepseeksvc.com^
 @@||doh.360.cn^
+@@||events.data.microsoft.com^
