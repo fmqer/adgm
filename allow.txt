@@ -91,3 +91,4 @@
 @@||cactus.jd.com^
 @@||xlog.jd.com^
 @@||mercury.jd.com^
+@@||ccc-x.jd.com^
