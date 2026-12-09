@@ -87,3 +87,7 @@
 @@||dsh-otel-collector.deepseeksvc.com^
 @@||doh.360.cn^
 @@||events.data.microsoft.com^
+@@||chat1.jd.com^
+@@||cactus.jd.com^
+@@||xlog.jd.com^
+@@||mercury.jd.com^
