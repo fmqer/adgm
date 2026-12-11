@@ -92,3 +92,4 @@
 @@||xlog.jd.com^
 @@||mercury.jd.com^
 @@||ccc-x.jd.com^
+@@||assets.mailerlite.com^$important
